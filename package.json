@@ -1,0 +1,31 @@
+{
+  "name": "authentication-system",
+  "version": "1.0.0",
+  "description": "Full-stack authentication system with React, Node.js, Express, and MongoDB",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend"
+  },
+  "keywords": [
+    "authentication",
+    "react",
+    "nodejs",
+    "express",
+    "mongodb",
+    "jwt",
+    "fullstack"
+  ],
+  "author": "Avinash Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/avinashdevofficial/authentication.git"
+  }
+}

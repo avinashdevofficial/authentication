@@ -1,0 +1,11 @@
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 2rem;
+}
+
+.auth-page .form-card {
+  width: 100%;
+  max-width: 380px;
+}
